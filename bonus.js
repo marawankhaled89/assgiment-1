@@ -1,23 +1,16 @@
 var createCounter = function(init) { 
    let x=init;
     const counter ={
-         
         increment (){ 
             return ++x
-
         },
         reset(){    
             return x
-
         },
         decrement(){
             return --x
 
         }
-
-
-
-
     }
     return counter 
     
